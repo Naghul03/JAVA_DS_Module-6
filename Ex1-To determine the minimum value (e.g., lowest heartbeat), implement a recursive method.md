@@ -4,11 +4,11 @@
 To write a JAVA program To determine the minimum value (e.g., lowest heartbeat), implement a recursive method.
 
 ## Algorithm
-1. 
-2. 
-3. 
-4.  
-5.   
+1. Start the program and initialize a non-empty array with sensor readings.
+2. Define a recursive method to find the minimum value in the array.
+3. If the array contains only one element, return that element as the base case.
+4. Recursively find the minimum of the remaining elements and compare it with the current element, returning the smaller value.
+5. Display the minimum sensor reading and stop the program. 
 
 ## Program:
 ```
